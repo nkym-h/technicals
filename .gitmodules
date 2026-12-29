@@ -1,0 +1,6 @@
+[submodule "web-standard"]
+	path = web-standard
+	url = https://github.com/nkym-h/web-standard.git
+[submodule "ai-dev-standard"]
+	path = ai-dev-standard
+	url = https://github.com/nkym-h/ai-dev-standard.git
