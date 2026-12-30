@@ -1,0 +1,52 @@
+name: 機能提案
+description: 新しい機能や改善を提案します。
+title: "[機能] "
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 機能概要
+      description: 追加・改善したい機能を簡潔に記載してください。
+      placeholder: 実現したい機能を記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: 背景・目的
+      description: この機能が必要な背景と目的を記載してください。
+      placeholder: 解決したい課題や期待する効果を記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: requirements
+    attributes:
+      label: 要件
+      description: 機能に必要な要件を記載してください。
+      placeholder: 必要な動作や制約を記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: 受入条件
+      description: 完了と判断するための条件を記載してください。
+      placeholder: 満たすべき条件を箇条書きで記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: 影響範囲
+      description: 影響する機能、利用者、システムなどを記載してください。
+      placeholder: 不明な場合は「不明」と記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: test-conditions
+    attributes:
+      label: テスト条件
+      description: 動作確認やテストで確認する内容を記載してください。
+      placeholder: 確認するシナリオや期待する結果を記載してください。
+    validations:
+      required: true
