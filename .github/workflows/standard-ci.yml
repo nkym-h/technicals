@@ -10,6 +10,6 @@ permissions:
 
 jobs:
   validate:
-    uses: nkym-h/standard/.github/workflows/standard-ci.yml@30857ce7bd791eb6c87dc60f540d2ae6ea7a44de
+    uses: nkym-h/standard/.github/workflows/standard-ci.yml@ce5a5aa920c07dc96896ac4323b940b9c0fbe7d8
     with:
       standard-path: standard
