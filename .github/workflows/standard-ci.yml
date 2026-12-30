@@ -1,0 +1,15 @@
+name: CI
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    uses: nkym-h/standard/.github/workflows/standard-ci.yml@30857ce7bd791eb6c87dc60f540d2ae6ea7a44de
+    with:
+      standard-path: standard
