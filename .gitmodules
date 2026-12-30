@@ -7,3 +7,6 @@
 [submodule "standard"]
 	path = standard
 	url = https://github.com/nkym-h/standard.git
+[submodule "windows11"]
+	path = windows11
+	url = https://github.com/nkym-h/windows11.git
