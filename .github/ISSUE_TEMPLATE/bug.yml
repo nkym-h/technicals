@@ -1,0 +1,52 @@
+name: 不具合報告
+description: 発生した不具合を報告します。
+title: "[不具合] "
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 不具合概要
+      description: 発生している不具合を簡潔に記載してください。
+      placeholder: どのような問題が発生しているか記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: 再現手順
+      description: 不具合を再現する手順を記載してください。
+      placeholder: 1. ...\n2. ...\n3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected-result
+    attributes:
+      label: 期待結果
+      description: 本来期待される動作を記載してください。
+      placeholder: 期待する結果を記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: actual-result
+    attributes:
+      label: 実際の結果
+      description: 実際に発生した動作やエラーを記載してください。
+      placeholder: 実際の結果やエラーメッセージを記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 実行環境
+      description: OS、ブラウザー、アプリケーションのバージョンなどを記載してください。
+      placeholder: 確認に必要な実行環境を記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: 影響範囲
+      description: 影響する機能や利用者、発生頻度などを記載してください。
+      placeholder: 不明な場合は「不明」と記載してください。
+    validations:
+      required: true

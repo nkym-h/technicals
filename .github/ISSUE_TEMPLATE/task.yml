@@ -1,0 +1,44 @@
+name: 作業依頼
+description: 実施する作業を登録します。
+title: "[作業] "
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 作業概要
+      description: 実施する作業を簡潔に記載してください。
+      placeholder: 作業内容を記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 目的
+      description: 作業を行う目的を記載してください。
+      placeholder: 作業が必要な理由や期待する効果を記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: work
+    attributes:
+      label: 作業内容
+      description: 実施する作業を具体的に記載してください。
+      placeholder: 作業項目を箇条書きで記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: completion-criteria
+    attributes:
+      label: 完了条件
+      description: 作業完了と判断する条件を記載してください。
+      placeholder: 完了時に満たすべき条件を記載してください。
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: 検証方法
+      description: 作業結果を確認する方法を記載してください。
+      placeholder: 実施するテストや確認手順を記載してください。
+    validations:
+      required: true
